@@ -1,0 +1,29 @@
+# Test File untuk SHA256 Hash Checker
+
+File ini dapat digunakan untuk testing script Compare-SHA256.ps1
+
+## SHA256 Hash dari file ini
+
+Untuk mendapatkan hash dari file test ini:
+
+```powershell
+Get-FileHash -Path "test-file.txt" -Algorithm SHA256
+```
+
+## Cara Testing
+
+1. Hitung hash file ini terlebih dahulu
+2. Copy hash tersebut ke clipboard
+3. Jalankan script dengan file ini sebagai target
+4. Seharusnya akan muncul "MATCH"
+
+## Test MISMATCH
+
+1. Copy hash yang salah/berbeda ke clipboard
+2. Jalankan script dengan file ini
+3. Seharusnya akan muncul "MISMATCH"
+
+---
+
+This is a test file for SHA256 hash comparison.
+The content doesn't matter much, just need some data to hash.
