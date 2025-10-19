@@ -1,0 +1,2 @@
+This is a test file for MD5 hashing.
+Used by Compare-MD5.ps1 for verification.
